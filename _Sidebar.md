@@ -17,7 +17,6 @@
             - [whitelisted](./Configuration:-minecraft:-fragBot#whitelisted)
             - [blacklist](./Configuration:-minecraft:-fragBot#blacklist)
             - [blacklisted](./Configuration:-minecraft:-fragBot#blacklisted)
-        - [guild](./Configuration:-minecraft:-guild)
 - [Commands](./Commands)
     - [Discord](./Commands:-Discord)
     - [Minecraft](./Commands:-Minecraft)
