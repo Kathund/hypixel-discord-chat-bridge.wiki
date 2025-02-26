@@ -1,5 +1,4 @@
-## Credits
-
+Credits
 - [Hypixel API Reborn](https://github.com/Hypixel-API-Reborn/hypixel-api-reborn)
 - [SkyHelper API](https://github.com/Altpapier/SkyHelperAPI)
 - [Mowojang API](https://mowojang.matdoes.dev/)
