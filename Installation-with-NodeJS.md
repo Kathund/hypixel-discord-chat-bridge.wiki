@@ -1,10 +1,9 @@
-## NodeJS
-
+## Requirements
 - Git
 - NodeJS >= 16.9
 - A Minecraft account
 
-### Setup Guide for NodeJS
+## Setup Guide for NodeJS
 
 To get started, clone down the repository using:
 
