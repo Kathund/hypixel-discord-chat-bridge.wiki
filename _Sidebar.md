@@ -4,7 +4,7 @@
     - [Docker](./Installation:-Docker)
 - [Configuration](./Configuration)
     - [minecraft](./Configuration:-minecraft)
-        - [minecraft](./Configuration:-minecraft:-bot)
+        - [bot](./Configuration:-minecraft:-bot)
 - [Commands](./Commands)
     - [Discord](./Commands:-Discord)
     - [Minecraft](./Commands:-Minecraft)
