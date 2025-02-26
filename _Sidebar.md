@@ -3,5 +3,5 @@
     - [NodeJS](./Installation:-NodeJS)
     - [Docker](./Installation:-Docker)
 - [Commands](./Commands)
-    - [Discord Commands](./Commands:-Discord)
-    - [Minecraft Commands](./Commands:-Minecraft)
+    - [Discord](./Commands:-Discord)
+    - [Minecraft](Commands:-Minecraft)
