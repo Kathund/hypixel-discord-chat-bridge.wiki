@@ -1,6 +1,9 @@
+## Command arguments
 `< >` = Required arguments
+
 `[ ]` = Optional arguments
 
+## Commands
 
 | Command   | Description                                      | Syntax                      | Example                             | Response                           |
 | --------- | ------------------------------------------------ | --------------------------- | ----------------------------------- | ---------------------------------- |
