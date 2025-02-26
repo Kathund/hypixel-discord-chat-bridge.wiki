@@ -10,5 +10,5 @@ The possible options are:
 - `{message}`
     - The message it self
 
-## Default Value
+# Default Value
 `{username} » {message}`
