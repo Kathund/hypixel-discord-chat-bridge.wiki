@@ -5,7 +5,7 @@
 - [Configuration](./Configuration)
     - [minecraft](./Configuration:-minecraft)
         - [bot](./Configuration-\-minecraft:-bot)
-            - [prefix](./Configuration-\-minecraft-\-prefix)
+            - [prefix](./Configuration---minecraft---prefix)
 - [Commands](./Commands)
     - [Discord](./Commands:-Discord)
     - [Minecraft](./Commands:-Minecraft)
