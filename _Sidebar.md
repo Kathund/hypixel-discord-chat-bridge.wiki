@@ -5,3 +5,4 @@
 - [Commands](./Commands)
     - [Discord](./Commands:-Discord)
     - [Minecraft](./Commands:-Minecraft)
+    - [SoopyV2](https://soopy.dev/commands)
