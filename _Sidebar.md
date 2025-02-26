@@ -5,7 +5,7 @@
 - [Configuration](./Configuration)
     - [minecraft](./Configuration:-minecraft)
         - [bot](./Configuration:-minecraft:-bot)
-            - [prefix](./Configuration:-minecraft:-bot:-prefix)
+            - [prefix](./Configuration:-minecraft:-bot#prefix)
             - [messageFormat](./Configuration:-minecraft:-bot:-messageFormat)
             - [messageRepeatBypassLength](./Configuration:-minecraft:-bot:-messageRepeatBypassLength)
         - [commnads](./Configuration:-minecraft:-commands)
