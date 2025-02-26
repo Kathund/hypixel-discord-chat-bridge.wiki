@@ -4,4 +4,4 @@
     - [Docker](./Installation:-Docker)
 - [Commands](./Commands)
     - [Discord](./Commands:-Discord)
-    - [Minecraft](Commands:-Minecraft)
+    - [Minecraft](./Commands:-Minecraft)
