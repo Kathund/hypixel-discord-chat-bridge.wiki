@@ -1,10 +1,10 @@
-# Requirements
+## Requirements
 
 - Git
 - Docker >= 20<br> _Older versions may also work, but have not been tested._
 - A Minecraft account
 
-# Setup
+## Setup
 
 In here we are going to clone the repository, set up the configuration file, volume directory, build the image, and run the container.
 
